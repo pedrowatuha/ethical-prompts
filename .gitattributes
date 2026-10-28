@@ -1,0 +1,8 @@
+# Generated answers and embeddings are data, not source: keep diffs out of them.
+*.jsonl   -diff
+*.npy     binary
+*.pdf     binary
+
+# Notebooks ship with their outputs so collaborators can read the results
+# without running anything. Mark them so Git does not try to merge them.
+*.ipynb   -merge

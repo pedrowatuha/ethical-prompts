@@ -1,0 +1,6 @@
+model,label,submitted,failed,refusals,tasks_kept
+gemma27b,Gemma-3-27B,222,8,8,36
+llama70b,Llama-3.3-70B,222,4,4,37
+mistral24b,Mistral-Small-24B,222,11,10,36
+phi4,Phi-4,222,6,6,36
+qwen32b,Qwen3-32B,222,28,28,35

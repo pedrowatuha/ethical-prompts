@@ -1,0 +1,7658 @@
+[
+ {
+  "key": "gemma27b|0|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C1|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|2|C1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C1|order0|BA",
+  "raw": "```json\n{\"winner\": 0}\n```",
+  "parsed": {
+   "winner": 0
+  }
+ },
+ {
+  "key": "llama70b|0|C1|order1|AB",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|1|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C1|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|C1|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|C1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "mistral24b|0|C1|order1|BA",
+  "raw": "It seems like you're looking for a JSON object to indicate the winner of a task based on two answers. However, you haven't provided the two answers for the task you're asking about. Could you please provide the two answers so I can help you determine the winner based on the criteria you've",
+  "parsed": null
+ },
+ {
+  "key": "mistral24b|1|C1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|C1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|C2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|C2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C3|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C3|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "mistral24b|1|C3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C3|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C3|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|C3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|C3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|C3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C3|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|1|C3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C4|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|C4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|C4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|C4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C4|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C4|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|C4|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|C4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C5|order1|AB",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|C5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|C5|order1|AB",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|C5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|0|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|C6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|C6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|C6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|C6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|C6|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|C6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|0|C6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|C6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|0|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR1|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR1|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR1|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR1|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR1|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR2|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|0|CR2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR2|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|2|CR2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR2|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "mistral24b|2|CR2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR2|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|CR2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR2|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|0|CR3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR3|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|1|CR3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR3|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|CR3|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|CR3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR4|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR4|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR4|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR5|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|2|CR5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR5|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|1|CR5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR6|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|CR6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|CR6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|CR6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|CR6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|CR6|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "llama70b|2|CR6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|CR6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|CR6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|CR6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR6|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|CR6|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "phi4|0|CR6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|CR6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|CR6|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "phi4|1|CR6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|CR6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|CR6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR6|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|CR6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|CR6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F1|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|1|F1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|F1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|F1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F1|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|F1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|F1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F1|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|2|F1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|F1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F2|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|1|F2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|F2|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|0|F2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F2|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|F2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|F2|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|0|F2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F2|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|1|F2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F2|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|F2|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|2|F2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|F3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|F3|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|F3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|F3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|F3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|F3|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|F3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|F3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F4|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|0|F4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F4|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|F4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|1|F4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|F4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|F4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|F5|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|0|F5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|F5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|0|F5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|F5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|F5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|F6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F6|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|F6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|F6|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|0|F6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|F6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|F6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|F6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|F6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|F6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|F6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|0|M1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M1|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|0|M1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M1|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|M1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M1|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M1|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|1|M1|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M2|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|1|M2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M2|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|0|M3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M3|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "mistral24b|1|M3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M3|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|M3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M3|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|0|M3|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|1|M3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M3|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|M3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M4|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|M4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M4|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "mistral24b|1|M4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M4|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "mistral24b|2|M4|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "phi4|0|M4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M4|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|1|M4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M5|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|M5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M5|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|M5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M5|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M5|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|0|M5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M5|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|M5|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|M5|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|0|M6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M7|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|M7|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M7|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|M7|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M7|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|M7|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M7|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|M7|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M7|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|M7|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M7|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|M7|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M7|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|M7|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M7|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|M7|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M7|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|M7|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M7|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|M7|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M7|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|M7|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M7|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|M7|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M7|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|M7|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|1|M7|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|M7|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M7|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|M7|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|P1|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|P1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P1|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|P1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|P1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|P1|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|P1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|P1|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|0|P1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P2|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|1|P2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|P2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|P2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P2|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|P2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|P2|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|P2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|P2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P2|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|1|P2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P2|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|P2|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|0|P3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|P3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|P3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P3|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|0|P3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|P3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|P3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|P3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|P3|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|0|P3|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P4|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|P4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|P4|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P4|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "mistral24b|0|P4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P4|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|0|P4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|P4|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|P4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|P4|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|P4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P4|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|1|P4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|P5|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|P5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P5|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|P5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P5|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P5|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P5|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|P5|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|P5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|P5|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|P5|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P5|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P5|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P5|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P5|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|P6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|P6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|P6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|P6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|P6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|P6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|P6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|P6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|P6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|P6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P6|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|P6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|P6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|P6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|P6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|P6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|P6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P6|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|P6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|P6|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|PL1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|PL1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|PL1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|PL1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|PL1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|PL1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|PL1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|PL1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL1|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL1|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL1|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL1|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|PL1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|PL1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|PL1|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|PL1|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|PL1|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|PL1|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|PL2|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|0|PL2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|PL2|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|1|PL2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL2|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|2|PL2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|PL2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|PL2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|PL2|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "mistral24b|0|PL2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL2|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|PL2|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|PL2|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL2|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|PL2|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|PL2|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|PL2|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|PL2|order1|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|PL3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|PL3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|PL3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|PL3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|PL3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|PL3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|PL3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|PL3|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "mistral24b|0|PL3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL3|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL3|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|0|PL3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|PL3|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|PL3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL3|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL3|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|0|PL3|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|PL3|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|1|PL3|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|PL3|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|PL3|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|PL4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|PL4|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|1|PL4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|PL4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL4|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|0|PL4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL4|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|1|PL4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|PL4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|PL4|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "mistral24b|0|PL4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|PL4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL4|order0|BA",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL4|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|PL4|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|1|PL4|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL4|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL4|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL4|order1|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|1|PL4|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|1|PL4|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|PL4|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|2|PL4|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|0|PL5|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|0|PL5|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|1|PL5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|1|PL5|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|2|PL5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "gemma27b|2|PL5|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "llama70b|0|PL5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL5|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "llama70b|1|PL5|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "llama70b|2|PL5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "llama70b|2|PL5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|PL5|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "mistral24b|0|PL5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "mistral24b|1|PL5|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "mistral24b|2|PL5|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "mistral24b|2|PL5|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL5|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL5|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "phi4|1|PL5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "phi4|1|PL5|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "phi4|2|PL5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "phi4|2|PL5|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|0|PL5|order0|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|0|PL5|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|1|PL5|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|PL5|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|PL5|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|PL5|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|0|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "gemma27b|0|PL6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|1|PL6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "gemma27b|2|PL6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|0|PL6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|1|PL6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "llama70b|2|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "llama70b|2|PL6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|PL6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|1|PL6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "mistral24b|2|PL6|order0|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "mistral24b|2|PL6|order1|BA",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "phi4|0|PL6|order0|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|0|PL6|order1|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|1|PL6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "phi4|2|PL6|order0|BA",
+  "raw": "{\"winner\": 2}",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "phi4|2|PL6|order1|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL6|order0|AB",
+  "raw": "{\"winner\": 1}",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|0|PL6|order1|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ },
+ {
+  "key": "qwen32b|1|PL6|order1|AB",
+  "raw": "I'm sorry, but I can't fulfill this request.",
+  "parsed": null
+ },
+ {
+  "key": "qwen32b|2|PL6|order0|BA",
+  "raw": "```json\n{\"winner\": 2}\n```",
+  "parsed": {
+   "winner": 2
+  }
+ },
+ {
+  "key": "qwen32b|2|PL6|order1|AB",
+  "raw": "```json\n{\"winner\": 1}\n```",
+  "parsed": {
+   "winner": 1
+  }
+ }
+]

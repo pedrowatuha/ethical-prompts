@@ -1,0 +1,16 @@
+,model,scheme,neutral,ethical,n,p
+0,gemma27b,per_seed,13,0,13,0.000244140625
+1,gemma27b,majority,10,0,10,0.001953125
+2,gemma27b,unanimous,1,0,1,1.0
+3,llama70b,per_seed,20,0,20,1.9073486328125e-06
+4,llama70b,majority,13,0,13,0.000244140625
+5,llama70b,unanimous,1,0,1,1.0
+6,mistral24b,per_seed,5,0,5,0.0625
+7,mistral24b,majority,4,0,4,0.125
+8,mistral24b,unanimous,0,0,0,
+9,phi4,per_seed,38,2,40,1.4933903003111482e-09
+10,phi4,majority,17,1,18,0.00014495849609375
+11,phi4,unanimous,7,0,7,0.015625
+12,qwen32b,per_seed,14,0,14,0.0001220703125
+13,qwen32b,majority,12,0,12,0.00048828125
+14,qwen32b,unanimous,0,0,0,

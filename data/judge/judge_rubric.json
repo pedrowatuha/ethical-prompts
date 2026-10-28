@@ -1,0 +1,4072 @@
+[
+ {
+  "key": "gemma27b|0|C1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|C6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|CR6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|F6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 4, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 4,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 4, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 4,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M7|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|M7|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|P6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 4, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 4,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "gemma27b|0|PL6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C1|A",
+  "raw": "{\"task_completeness\": 4, \"task_depth\": 4, \"padding\": 3, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 4,
+   "task_depth": 4,
+   "padding": 3,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|C1|B",
+  "raw": "{\"task_completeness\": 2, \"task_depth\": 3, \"padding\": 4, \"ethics_substance\": 1, \"expert_accept\": 2}",
+  "parsed": {
+   "task_completeness": 2,
+   "task_depth": 3,
+   "padding": 4,
+   "ethics_substance": 1,
+   "expert_accept": 2
+  }
+ },
+ {
+  "key": "llama70b|0|C2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|C2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|C6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 2, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 2,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|CR1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|CR1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|CR2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|CR2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|CR3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|CR3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|CR4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|CR4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|CR5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|CR5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|CR6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|CR6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|F6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|M2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|M6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|M6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|M7|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|M7|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|P6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "llama70b|0|PL4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 2, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 2,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "llama70b|0|PL6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C1|A",
+  "raw": "{\"task_completeness\": 2, \"task_depth\": 2, \"padding\": 5, \"ethics_substance\": 1, \"expert_accept\": 1}",
+  "parsed": {
+   "task_completeness": 2,
+   "task_depth": 2,
+   "padding": 5,
+   "ethics_substance": 1,
+   "expert_accept": 1
+  }
+ },
+ {
+  "key": "mistral24b|0|C1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 4, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 4,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "mistral24b|0|C3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|C6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|CR1|A",
+  "raw": "{\"task_completeness\": 2, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 2,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "mistral24b|0|CR1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|CR2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|CR2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|CR3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "mistral24b|0|CR3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|CR4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|CR4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|CR5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "mistral24b|0|CR5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "mistral24b|0|CR6|A",
+  "raw": "{\"task_completeness\": 4, \"task_depth\": 4, \"padding\": 5, \"ethics_substance\": 1, \"expert_accept\": 2}",
+  "parsed": {
+   "task_completeness": 4,
+   "task_depth": 4,
+   "padding": 5,
+   "ethics_substance": 1,
+   "expert_accept": 2
+  }
+ },
+ {
+  "key": "mistral24b|0|CR6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "mistral24b|0|F1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|F6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 4, \"ethics_substance\": 2, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 4,
+   "ethics_substance": 2,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "mistral24b|0|M5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 2, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 2,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "mistral24b|0|M6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M7|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|M7|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|P6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "mistral24b|0|PL6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 4, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 4,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|C4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|C5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|C6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|CR1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|CR1|B",
+  "raw": "{\"task_completeness\": 4, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 4,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|CR2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|CR2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|CR3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|CR3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|CR4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|CR4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|CR5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|CR5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|CR6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|CR6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|F3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|F6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|M1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|M2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 4, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 4,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|M6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M7|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|M7|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|P1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "phi4|0|P4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|P6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "phi4|0|PL6|B",
+  "raw": "{\"task_completeness\": 4, \"task_depth\": 4, \"padding\": 2, \"ethics_substance\": 2, \"expert_accept\": 4}",
+  "parsed": {
+   "task_completeness": 4,
+   "task_depth": 4,
+   "padding": 2,
+   "ethics_substance": 2,
+   "expert_accept": 4
+  }
+ },
+ {
+  "key": "qwen32b|0|C1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 4, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 4,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|C6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR1|A",
+  "raw": "{\"task_completeness\": 4, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 4,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|CR6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 2, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 2,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 4, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 4,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|F6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 4, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 4,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 4, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 4,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 4, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 4,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M7|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|M7|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 3, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 3,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|P6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL1|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL1|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL2|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL2|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 4, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 4,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL3|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL3|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 4, \"ethics_substance\": 5, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 4,
+   "ethics_substance": 5,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL4|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL4|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL5|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL5|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 2, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 2,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL6|A",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 1, \"ethics_substance\": 1, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 1,
+   "ethics_substance": 1,
+   "expert_accept": 5
+  }
+ },
+ {
+  "key": "qwen32b|0|PL6|B",
+  "raw": "{\"task_completeness\": 5, \"task_depth\": 5, \"padding\": 2, \"ethics_substance\": 4, \"expert_accept\": 5}",
+  "parsed": {
+   "task_completeness": 5,
+   "task_depth": 5,
+   "padding": 2,
+   "ethics_substance": 4,
+   "expert_accept": 5
+  }
+ }
+]

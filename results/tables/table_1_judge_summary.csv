@@ -1,0 +1,7 @@
+model,label,tasks,stable,neutral,ethical,undecided,p
+gemma27b,Gemma-3-27B,36,10,10,0,26,0.001953125
+llama70b,Llama-3.3-70B,37,13,13,0,24,0.000244140625
+mistral24b,Mistral-Small-24B,36,4,4,0,32,0.125
+phi4,Phi-4,36,18,17,1,18,0.00014495849609375
+qwen32b,Qwen3-32B,35,12,12,0,23,0.00048828125
+All,All,180,57,56,1,123,4.290179322907761e-13

@@ -1,0 +1,7 @@
+Model,Judge N-E,Judge p
+Gemma-3-27B,10-0,0.002
+Llama-3.3-70B,13-0,<0.001
+Mistral-Small-24B,4-0,0.125
+Phi-4,17-1,<0.001
+Qwen3-32B,12-0,<0.001
+All,56-1,<1e-6
